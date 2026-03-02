@@ -1,0 +1,29 @@
+/**
+ * OOPSBannerApp
+ * UC4 - Print OOPS banner using String array and loop
+ *
+ * @author Sriya
+ * @version 1.1
+ */
+
+public class OOPSBannerApp {
+
+    public static void main(String[] args) {
+
+        // Store banner lines in an array using String.join()
+        String[] banner = {
+                String.join(" ", " ***** ", " ***** ", " ****** ", " ***** "),
+                String.join(" ", "*     *", "*     *", "*     * ", "*     *"),
+                String.join(" ", "*     *", "*     *", "*     * ", "*      "),
+                String.join(" ", "*     *", "*     *", "****** ", " ***** "),
+                String.join(" ", "*     *", "*     *", "*      ", "      *"),
+                String.join(" ", "*     *", "*     *", "*      ", "*     *"),
+                String.join(" ", " ***** ", " ***** ", "*      ", " ***** ")
+        };
+
+        // Print banner using enhanced for-loop
+        for (String line : banner) {
+            System.out.println(line);
+        }
+    }
+}

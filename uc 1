@@ -1,0 +1,15 @@
+/**
+ * OOPSBannerApp
+ * UC1 - Print the literal text "OOPS"
+ *
+ * @author Sriya
+ * @version 1.0
+ */
+
+public class OOPSBannerApp {
+
+    public static void main(String[] args) {
+        // Printing the word OOPS
+        System.out.println("OOPS");
+    }
+}

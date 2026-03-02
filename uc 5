@@ -1,0 +1,29 @@
+/**
+ * OOPSBannerApp
+ * UC5 - Concise banner creation using combined array initialization
+ *
+ * @author Sriya
+ * @version 1.2
+ */
+
+public class OOPSBannerApp {
+
+    public static void main(String[] args) {
+
+        // Declare and initialize banner array in a single statement
+        String[] banner = {
+                String.join(" ", " ***** ", " ***** ", " ****** ", " ***** "),
+                String.join(" ", "*     *", "*     *", "*     * ", "*     *"),
+                String.join(" ", "*     *", "*     *", "*     * ", "*      "),
+                String.join(" ", "*     *", "*     *", "****** ", " ***** "),
+                String.join(" ", "*     *", "*     *", "*      ", "      *"),
+                String.join(" ", "*     *", "*     *", "*      ", "*     *"),
+                String.join(" ", " ***** ", " ***** ", "*      ", " ***** ")
+        };
+
+        // Display the banner using enhanced for-loop
+        for (String line : banner) {
+            System.out.println(line);
+        }
+    }
+}
